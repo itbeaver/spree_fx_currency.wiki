@@ -1,1 +1,1 @@
-How to automatically update currencies everyday?
+[How to automatically update currencies everyday?](https://github.com/itbeaver/spree_fx_currency/wiki/How-to-automatically-update-currencies-everyday)
