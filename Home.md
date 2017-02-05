@@ -1,0 +1,1 @@
+Welcome to the spree_fx_currency wiki!
