@@ -1,0 +1,1 @@
+How to automatically update currencies everyday?
